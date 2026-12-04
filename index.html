@@ -107,7 +107,7 @@
                 <span class="metric-label">events/sec, PSS simulator</span>
             </div>
             <div class="metric">
-                <span class="metric-value" data-count="41" data-suffix="×">41×</span>
+                <span class="metric-value" data-count="41" data-suffix="×">41*</span>
                 <span class="metric-label">speedup, protein modeling</span>
             </div>
             <div class="metric">
@@ -157,30 +157,33 @@
             <h2 class="title">Current Focus</h2>
             <article class="card focus-card">
                 <div class="focus-header">
-                    <h3>Distributed In-Memory Live NBA Box-Score &amp; Telemetry Engine</h3>
+                    <h3>Custom C++ Deep Learning Engine</h3>
                     <span class="badge pulse">Active development</span>
                 </div>
                 <p>
-                    A strongly consistent, distributed engine that ingests a rapid stream of play-by-play
-                    events from live games and replicates updated player stats across a server cluster,
-                    with no lag and no dropped events.
+                    I previously built aneural network engine built in C++ from scratch, with a custom DAG-based
+                    automatic differentiation system and memory arena for efficient tensor allocation.
+                    The current goal is to improve training performance through low-level CPU and GPU
+                    optimization.
                 </p>
                 <p>
-                    Built from scratch in <span class="highlight">Java 21+</span> using
-                    <span class="highlight">Virtual Threads</span> for thousands of concurrent requests, a
-                    custom <span class="highlight">Raft consensus protocol</span> over
-                    <span class="highlight">gRPC</span> for replication, and
-                    <span class="highlight">off-heap Direct ByteBuffers</span> to avoid GC pauses during
-                    rapid stat updates.
+                    Now, I'm implementing optimized matrix multiplication with cache blocking and SIMD,
+                    then adding CUDA kernels for GPU-accelerated training. I'll benchmark CPU and GPU
+                    execution using freely available NVIDIA GPUs through platforms such as Google Colab
+                    or Kaggle.
+                </p>
+                <p>
+                    As an extension, I plan to add a small audio-classification task, such as spoken-digit
+                    recognition, to test the engine on a second data modality alongside image models.
                 </p>
                 <div class="tag-list">
-                    <span class="badge">Java 21</span>
-                    <span class="badge">Virtual Threads</span>
-                    <span class="badge">Netty</span>
-                    <span class="badge">Raft Consensus</span>
-                    <span class="badge">gRPC</span>
-                    <span class="badge">Direct ByteBuffers</span>
-                    <span class="badge">Distributed Systems</span>
+                    <span class="badge">C++</span>
+                    <span class="badge">Automatic Differentiation</span>
+                    <span class="badge">Matrix Multiplication</span>
+                    <span class="badge">SIMD</span>
+                    <span class="badge">CUDA</span>
+                    <span class="badge">GPU Computing</span>
+                    <span class="badge">Deep Learning</span>
                 </div>
             </article>
         </section>

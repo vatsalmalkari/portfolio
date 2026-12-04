@@ -1,5 +1,15 @@
 
 const projects = [
+    {
+    title: "Distributed Event Processing System",
+    desc: "Built a distributed NBA telemetry service in Java 21 with a custom Raft consensus implementation, gRPC communication, write-ahead logging, and PostgreSQL persistence. Supports replicated event ingestion, leader failover, and node recovery across a three-node Docker cluster.",
+    images: [
+      { src: "./assets/nba-telemetry.png", caption: "Distributed NBA telemetry system" },
+    ],
+    tags: ["Java", "Distributed Systems", "Raft", "gRPC", "PostgreSQL", "Docker"],
+    github: "https://github.com/vatsalmalkari/NBA-Box-Score-Telemetry-Engine",
+    roles: ["backend"],
+  },
   {
     title: "PSS Telecom Network Simulator",
     desc: "C++ discrete event engine processing 1.36M events/sec with Dijkstra routing, 1+1 protection switching, and lock-free concurrency. Deployed via Flask REST API, SQLite, and Docker/Kubernetes, scaling to 10K services in a 43.8MB memory footprint.",
@@ -7,7 +17,7 @@ const projects = [
       { src: "./assets/bms.png", caption: "Simulator API: add links, inject faults, observe packet flow" },
     ],
     tags: ["C++", "Systems", "Docker", "Backend"],
-    github: "https://github.com/vatsalmalkari",
+    github: "https://github.com/vatsalmalkari/optical-transponder",
     roles: ["backend"],
   },
   {
@@ -38,7 +48,7 @@ const projects = [
       { src: "./assets/task-scheduler.png", caption: "Concurrent execution: min heap scheduling with pthread sync" },
     ],
     tags: ["C", "Systems", "Concurrency"],
-    github: "https://github.com/vatsalmalkari/task-scheduler",
+    github: "https://github.com/vatsalmalkari/task_scheduler",
     roles: ["backend"],
   },
   {
@@ -66,7 +76,7 @@ const projects = [
 const experience = [
   {
     company: "Nokia Bell Labs",
-    role: "Software Verification Engineer Co-op",
+    role: "Optical Networking Co-op",
     dates: "May 2026 – Aug 2026",
     bullets: [
       "Reverse engineered REST API specs with cross-functional teams to build an isolated simulator, enabling safe testing without risking production hardware.",
